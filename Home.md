@@ -1,9 +1,9 @@
 collaborators:
 
-tsila kasesl
-yehoda fridman
-yaron goldshtein
-elizor kelner
+Tsila Kasesl ;
+yehoda fridman ;
+yaron goldshtein ;
+elizor kelner ;
 
 **source codes**
 
